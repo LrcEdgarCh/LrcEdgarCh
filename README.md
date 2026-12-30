@@ -1,30 +1,24 @@
 
-# Hola,Soy Edgar Chavez! 👋
+# Hi, I´m Edgar Chavez! 👋
 
 
-## Acerca de mi 🚀 
+## About me 🚀 
 
-Tengo una licenciatura en Relaciones Comerciales (Título en trámite).
+I have a Bachelor’s degree in Commercial Relations (coursework completed, degree pending). 
 
-Me interesa desarrollarme profesionalmente en el área de ciencia de datos donde pueda aportar valor mediante la mejora continua en la toma de desiciones estratégicas y construir una carea a largo plazo en esta área.
+I am interested in developing professionally in the field of data science, where I can help make strategic decisions and build a long-term career.
 
-## Habilidades técnicas 🛠
 
-| Habilidad | NIVEL    | Libererias                |
+## SKILLS 🛠
+
+| SKILL | LEVEL    | LIBRARY                |
 | :-------- | :------- | :------------------------- |
-| Python | Intermedio | Pandas, Seaborn, Matplotib and sckitlearn |
-| Excell | Intermedio | |
+| Python | Intermediate | Pandas, Seaborn, Matplotib and sckitlearn |
+| Excell | Intermediate | |
 
-## Idiomas
+## LANGUAGES
 
-| Idioma | NIVEL    | Certificación                |
+| LANGUAGE | LEVEL    | CERTIFICATION               |
 | :-------- | :------- | :------------------------- |
-| Español | Nativo |  |
-| Ingles | Intermedio B1 | Certificado de 4 habilidades por el IPN |
-
-
-
-## 🔗 Links
-[[Versión en ingles]](https://github.com/LrcEdgarCh/LrcEdgarCh/blob/main/README.md)
-
-[[Linkedin]](https://www.linkedin.com/in/edgar-chavez-319a90201/)
+| Español | Native |  |
+| Ingles |  B1 | 4 skills english certification (IPN) |
